@@ -1,59 +1,44 @@
 # Naga Abishe Kumar
 
-\<p align="center">
-&#x20; $\text{\textit{Mathematics · Physical Sciences · Computational Investigation}}$
-\</p>
-
-\<p align="center">
-&#x20; $\text{\textit{A curiosity for the principles that govern the natural world.}}$
-\</p>
+<p align="center">
+  <em>Mathematics · Physical Sciences · Computational Investigation</em>
+</p>
+<p align="center">
+  <em>A curiosity for the principles that govern the natural world.</em>
+</p>
 
 ---
 
 ### About
 
-$\text{\textit{My curiosity about science stems from a fascination with the world around me and the principles that govern it. I have always been intrigued by how seemingly complex natural phenomena can often be understood through a relatively small set of underlying principles.}}$
+<p><em>My curiosity about science stems from a fascination with the world around me and the principles that govern it. I have always been intrigued by how seemingly complex natural phenomena can often be understood through a relatively small set of underlying principles.</em></p>
 
-$\text{\textit{What fascinates me most is the connection between mathematical reasoning and physical intuition: how an equation represents an underlying structure, how relationships between quantities reflect their interactions, and how these ideas help us develop a deeper understanding of the natural world.}}$
+<p><em>What fascinates me most is the connection between mathematical reasoning and physical intuition: how an equation represents an underlying structure, how relationships between quantities reflect their interactions, and how these ideas help us develop a deeper understanding of the natural world.</em></p>
 
-$\text{\textit{I am currently pursuing an undergraduate degree in Artificial Intelligence and Machine Learning. As my interests have grown, I have found myself increasingly drawn towards mathematics and the physical sciences, particularly the scientific problems that computational methods can help explore.}}$
+<p><em>Although my undergraduate education is in Artificial Intelligence and Machine Learning, my interests have increasingly extended towards mathematics and the physical sciences. I see machine learning, numerical methods, and mathematical modelling not as ends in themselves, but as tools to investigate scientific problems.</em></p>
 
 ### Research Interests
 
-$\text{\textit{Computational Physics}}$
+<p align="center"><em>Computational Physics · Scientific Machine Learning · Mathematical Modelling · Inverse Problems · Statistical Learning · Physical Reconstruction</em></p>
 
-$\text{\textit{Scientific Machine Learning}}$
+### A Scientific Perspective
 
-$\text{\textit{Mathematical Modelling}}$
+<p><em>I am particularly drawn to problems where the underlying system cannot be observed directly, and its behaviour must be inferred from incomplete or indirect observations.</em></p>
 
-$\text{\textit{Inverse Problems and Physical Reconstruction}}$
+<p><em>What interests me is not simply applying a computational method, but understanding the reasoning behind it: identifying the assumptions, examining the limitations, and determining whether the results genuinely capture the phenomenon being investigated.</em></p>
 
-$\text{\textit{Statistical Learning and Uncertainty}}$
+<p><em>I find the interplay between physical intuition, mathematical descriptions, and computational approaches especially interesting. Each offers a different perspective on the same problem, and I enjoy exploring how they complement one another.</em></p>
 
-$\text{\textit{Deep Learning for Scientific Applications}}$
+### Questions I Keep Returning To
 
-### On Scientific Investigation
+<p><em>How much can we understand about a physical system from limited observations?</em></p>
 
-$\text{\textit{I view machine learning, numerical methods, and mathematical modelling not as ends in themselves, but as tools to investigate physical systems, analyse observations, and explore relationships that are difficult to study analytically alone.}}$
+<p><em>Can computational models capture the underlying principles governing a physical phenomenon?</em></p>
 
-$\text{\textit{I am particularly interested in problems where the underlying system cannot be observed directly, and its behaviour must be inferred from incomplete or indirect observations.}}$
+<p><em>How do mathematical assumptions influence what we can infer from observations?</em></p>
 
-$\text{\textit{What interests me is not only the application of a method, but the reasoning behind it: understanding the problem, identifying its assumptions, and determining whether a computational approach genuinely captures the phenomenon being investigated.}}$
-
-### Questions I Find Interesting
-
-$\text{\textit{How much can we understand about a physical system from limited observations?}}$
-
-$\text{\textit{Can machine learning capture the underlying principles governing a physical phenomenon?}}$
-
-$\text{\textit{How do mathematical assumptions influence what we can infer from observations?}}$
-
-$\text{\textit{Where do classical numerical methods and learning-based approaches complement one another?}}$
-
-### Looking Ahead
-
-$\text{\textit{I hope to deepen my understanding of physical systems and develop a more critical approach to scientific investigation. I am particularly interested in learning how research questions are formulated, how assumptions are evaluated, and how mathematical and computational methods evolve through observation and experimentation.}}$
+<p><em>Where do classical numerical methods and learning-based approaches complement one another?</em></p>
 
 ---
 
-\<p align="center">   $\text{\textit{There is always more to understand.}}$ \</p>
+<p align="center"><em>There is always more to understand.</em></p>
