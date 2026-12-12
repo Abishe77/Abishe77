@@ -1,4 +1,4 @@
-# *Abishek*
+# *Naga Abishe Kumar*
 
 <p align="center"><em>Scientific Inquiry · Mathematics · Computation</em></p>
 
