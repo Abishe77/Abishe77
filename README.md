@@ -1,16 +1,12 @@
-# \<div align="center">\<em>Abishek\</em>\</div>
+# *Abishek*
 
-\<div align="center">
-&#x20; \<em>Scientific Inquiry · Mathematics · Computation\</em>
-\</div>
+<p align="center"><em>Scientific Inquiry · Mathematics · Computation</em></p>
 
-\<br>
-
-\<div align="center">   \*Understanding nature through mathematical reasoning and computational investigation.\* \</div>
+<p align="center"><em>Understanding nature through mathematical reasoning and computational investigation.</em></p>
 
 ---
 
-## \<em>About\</em>
+## *About*
 
 I am an undergraduate student of Artificial Intelligence and Machine Learning, interested in understanding physical systems through mathematics, scientific computing, and machine learning.
 
@@ -20,7 +16,7 @@ I am interested not merely in building models, but in understanding what they le
 
 ---
 
-## \<em>Research Interests\</em>
+## *Research Interests*
 
 - Scientific Machine Learning
 - Computational Physics
@@ -31,7 +27,7 @@ I am interested not merely in building models, but in understanding what they le
 
 ---
 
-## \<em>Selected Investigations\</em>
+## *Selected Investigations*
 
 ### Butterfly
 
@@ -53,13 +49,13 @@ Exploring how spatial noise, covariance structure, and measurement uncertainty i
 
 ---
 
-## \<em>Methods and Instruments\</em>
+## *Methods and Instruments*
 
 Python · PyTorch · TensorFlow · NumPy · SciPy · Scientific Visualisation · Deep Learning · Numerical Methods
 
 ---
 
-## \<em>Current Questions\</em>
+## *Current Questions*
 
 - How much physical structure can a neural network recover from sparse observations?
 - Can physical constraints improve the reliability of learned reconstructions?
@@ -68,4 +64,4 @@ Python · PyTorch · TensorFlow · NumPy · SciPy · Scientific Visualisation ·
 
 ---
 
-\<div align="center">   \<em>Driven by curiosity. Guided by evidence. Refined through investigation.\</em> \</div>
+<p align="center"><em>Driven by curiosity. Guided by evidence. Refined through investigation.</em></p>
