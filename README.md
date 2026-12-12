@@ -1,53 +1,35 @@
 # *Naga Abishe Kumar*
 
-<p align="center"><em>Mathematics · Physical Sciences · Computational Investigation</em></p>
+<p align="center"><em>Mathematics · Physics · Scientific Computing</em></p>
 
-<p align="center"><em>Exploring the principles that govern the natural world.</em></p>
-
----
-
-## *About*
-
-My curiosity lies in understanding how the world around us works, and how seemingly complex natural phenomena can often be explained through a relatively small set of underlying principles.
-
-I am particularly fascinated by the relationship between mathematical reasoning and physical intuition — how abstract mathematical ideas describe physical systems, how relationships between quantities reveal their interactions, and how these descriptions help us understand nature.
-
-Currently pursuing an undergraduate degree in Artificial Intelligence and Machine Learning, I have become increasingly interested in the scientific problems that computational methods can help investigate.
-
-I see machine learning, numerical methods, and mathematical modelling not as ends in themselves, but as tools for studying physical systems, analysing observations, and exploring relationships that are difficult to investigate analytically alone.
-
-## *Research Interests*
-
-- Scientific Machine Learning
-- Computational Physics
-- Mathematical Modelling
-- Inverse Problems and Physical Reconstruction
-- Statistical Learning and Uncertainty
-- Deep Learning for Scientific Applications
-
-## *Independent Investigations*
-
-### Butterfly
-*Reconstructing physical fields from incomplete observations.*
-
-Exploring the reconstruction of experimental fluid velocity fields from sparse sensor measurements, and investigating how mathematical and learning-based approaches recover the behaviour of complex physical systems.
-
-### Olin
-*Understanding gravitational lensing through inverse inference.*
-
-Investigating how physical properties of gravitational lensing systems can be inferred from simulated observations, exploring the relationship between mathematical models and observable data.
-
-### EEG Structured Noise Lab
-*Source localisation under spatially structured uncertainty.*
-
-Studying how spatial noise and covariance structures influence the estimation of underlying signal sources, and examining the assumptions involved in measurement and reconstruction.
-
-## *A Continuing Interest*
-
-I am interested in how scientific questions are formulated, how mathematical assumptions shape our models, and how computational results can be evaluated against the physical phenomena they are intended to describe.
-
-There is much more to explore, and I hope to keep doing so through independent investigations, collaboration, and research.
+<p align="center"><em>A curiosity for the principles underlying the natural world.</em></p>
 
 ---
 
-<p align="center"><em>Understanding the phenomenon matters as much as understanding the method.</em></p>
+### *A Note on My Interests*
+
+My curiosity about science stems from a fascination with the world around me and the principles that govern it. I have always found it interesting how seemingly complex natural phenomena can often be understood through a relatively small set of underlying principles.
+
+What fascinates me most is the connection between mathematical reasoning and physical intuition: how abstract ideas describe physical phenomena, how relationships between quantities reveal their interactions, and how these descriptions help us understand the natural world.
+
+I am currently pursuing an undergraduate degree in Artificial Intelligence and Machine Learning. Along the way, my interests have increasingly extended towards mathematics and the physical sciences. I have come to see machine learning, numerical methods, and mathematical modelling as tools for investigating scientific problems rather than ends in themselves.
+
+### *Fields of Interest*
+
+Computational Physics · Scientific Machine Learning · Mathematical Modelling · Inverse Problems · Statistical Learning · Physical Reconstruction
+
+### *On Scientific Investigation*
+
+I am particularly interested in problems where the underlying system cannot be observed directly, and its behaviour must be inferred from incomplete or indirect measurements.
+
+I enjoy exploring how mathematical descriptions, physical assumptions, and computational methods come together in such problems. Just as importantly, I find it necessary to question the limitations of these methods and understand whether their results genuinely reflect the phenomena being studied.
+
+### *Questions Worth Exploring*
+
+How can we understand a physical system from only a limited number of observations? Can computational models capture the underlying principles governing a phenomenon? Where do mathematical assumptions meet the limitations of real observations?
+
+These are some of the questions that continue to shape my interests. I hope to explore them further through independent research, academic collaboration, and deeper study.
+
+---
+
+<p align="center"><em>There is always more to understand.</em></p>
